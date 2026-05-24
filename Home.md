@@ -9,5 +9,5 @@ For code-level documentation (READMEs, architecture diagrams, API specs), check 
 - [Project Proposal](./Project-Proposal): what the project is trying to achieve
 - [Roadmap](./Roadmap): milestones and current focus
 - [Random Thoughts](./Random-Thoughts): running log of our sync-ups
-- [Decisions Log](./Decisions-Log): key choices and rationales
+- [Decisions-Log](./Decisions-Log): key choices and rationales
 - [Tech Stack](./Tech-Stack): tools used
