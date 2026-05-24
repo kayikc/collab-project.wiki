@@ -6,8 +6,8 @@ For code-level documentation (READMEs, architecture diagrams, API specs), check 
 
 ### Quick links
 
-- [Project Proposal](./Project-Proposal): what the project is trying to achieve
-- [Roadmap](./Roadmap): milestones and current focus
-- [Random Thoughts](./Random-Thoughts): running log of our sync-ups
-- [Decisions-Log](./Decisions-Log): key choices and rationales
-- [Tech Stack](./Tech-Stack): tools used
+- [Project Proposal](./Project-Proposal)
+- [Roadmap](./Roadmap)
+- [Random Thoughts](./Random-Thoughts)
+- [Decisions-Log](./Decisions-Log)
+- [Tech Stack](./Tech-Stack)
